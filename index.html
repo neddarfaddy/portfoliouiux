@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fady Neddar - UI/UX Designer</title>
+    <meta
+      name="description"
+      content="Product UI/UX portfolio for Fady Neddar, focused on clear interfaces for complex products, dashboards, booking flows, and interaction-heavy systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fady Neddar - UI/UX Designer" />
+    <meta
+      property="og:description"
+      content="Product UI/UX portfolio focused on complex products, dashboards, booking flows, and interaction-heavy systems."
+    />
+    <meta property="og:image" content="./imgs/social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fady Neddar - UI/UX Designer" />
+    <meta
+      name="twitter:description"
+      content="Product UI/UX portfolio focused on complex products, dashboards, booking flows, and interaction-heavy systems."
+    />
+    <meta name="twitter:image" content="./imgs/social-preview.png" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#121312" />
+    <script>
+      try {
+        const theme = localStorage.getItem("portfolio-theme") || "default";
+        const themeBackgrounds = {
+          default: "#121312",
+          olive: "#11140e",
+          cyan: "#101618",
+          wine: "#170f12",
+          ember: "#17110d",
+          plum: "#141018",
+          mono: "#111111",
+          paper: "#f3efe8",
+          "mint-light": "#e9f0e8",
+          "sky-light": "#e8eef0",
+          "blush-light": "#f0e9e9",
+          pink: "#f5e5ee"
+        };
+        const themeTransitionBackgrounds = {
+          default: "#0e0f0e",
+          olive: "#0c100b",
+          cyan: "#0b1010",
+          wine: "#100b0d",
+          ember: "#100d0a",
+          plum: "#0f0c11",
+          mono: "#050505",
+          paper: "#ded9cf",
+          "mint-light": "#d9e2d7",
+          "sky-light": "#d7e2e6",
+          "blush-light": "#e2d6d8",
+          pink: "#ead1df"
+        };
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.style.setProperty("--initial-bg", themeBackgrounds[theme] || "#121312");
+        document.documentElement.style.setProperty("--initial-transition-bg", themeTransitionBackgrounds[theme] || "#0e0f0e");
+      } catch {
+        document.documentElement.setAttribute("data-theme", "default");
+        document.documentElement.style.setProperty("--initial-bg", "#121312");
+        document.documentElement.style.setProperty("--initial-transition-bg", "#0e0f0e");
+      }
+    </script>
+    <style>
+      html,
+      body {
+        min-height: 100%;
+        margin: 0;
+        background: var(--initial-bg, #121312);
+        color: #f1f1f1;
+        color-scheme: dark;
+      }
+
+      body {
+        min-height: 100vh;
+      }
+
+      .page-transition {
+        position: fixed;
+        inset: 0;
+        z-index: 500;
+        pointer-events: none;
+        background: var(--initial-transition-bg, var(--initial-bg, #121312));
+      }
+
+    </style>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-transition" aria-hidden="true"></div>
+    <div class="background-waves" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <nav class="nav-shell">
+        <div class="nav-left">
+          <a class="brand" href="./index.html" aria-label="Fady Neddar home">Fady Neddar</a>
+          <span class="divider" aria-hidden="true">|</span>
+          <a href="./work.html">Work</a>
+          <span class="divider" aria-hidden="true">|</span>
+          <a href="#approach">Approach</a>
+          <span class="divider" aria-hidden="true">|</span>
+          <a href="./about.html">About</a>
+        </div>
+        <button
+          class="mobile-menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          data-mobile-menu-toggle
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <button class="button button-light nav-cta" type="button" data-contact-open>
+          <span class="icon-arrow" aria-hidden="true"></span>
+          <span>Let's Work Together</span>
+        </button>
+        <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+          <a href="./work.html">Work</a>
+          <a href="#approach">Approach</a>
+          <a href="./about.html">About</a>
+          <button class="button button-light" type="button" data-contact-open>
+            <span class="icon-arrow" aria-hidden="true"></span>
+            <span>Let's Work Together</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-grid">
+          <h1 class="intro-title">
+            UI/UX Designer building clear interfaces for complex products, dashboards,
+            booking flows, and interaction-heavy systems.
+          </h1>
+
+          <aside class="contact-panel" aria-label="Contact">
+            <button class="email-card" type="button" data-contact-open>
+              <span class="email-card-label">Email</span>
+              <span class="email-card-address">neddarfaddy@gmail.com</span>
+              <span class="email-card-note">Project enquiries, product work, and UI audits.</span>
+              <span class="icon-arrow" aria-hidden="true"></span>
+            </button>
+          </aside>
+        </div>
+
+        <div class="work-row">
+          <div class="availability">
+            <p class="clock-line">
+              <span>(Online)</span>
+              <span id="current-time">Now, --:--:-- GMT+1</span>
+            </p>
+            <p>
+              I design product screens with a lot of moving parts: forms, tables, filters,
+              booking flows, dashboards, and content-heavy interfaces. My background is B2B SaaS,
+              web work, HTML/CSS, some JavaScript, and AI-assisted prototyping.
+            </p>
+            <div class="button-row">
+              <button class="button button-light" type="button" data-contact-open>
+                <span class="icon-arrow" aria-hidden="true"></span>
+                <span>Let's Work Together</span>
+              </button>
+              <a class="button button-dark" href="./work.html">
+                <span class="icon-arrow" aria-hidden="true"></span>
+                <span>View All Work</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-grid" aria-label="Selected work">
+            <a class="project-card" href="./careroute.html" aria-label="View CareRoute case study">
+              <div class="project-media project-media-careroute" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <h2>CareRoute</h2>
+              <p>
+                A healthcare booking app that guides users from symptoms to the right type of care,
+                then helps them compare doctors and book an appointment.
+              </p>
+              <span class="case-link">
+                <span class="icon-arrow" aria-hidden="true"></span>
+                <span>View Case Study</span>
+              </span>
+            </a>
+
+            <a class="project-card" href="./marathon.html" aria-label="View Marathon UX Audit and UI Redesign case study">
+              <div class="project-media project-media-image" role="img" aria-label="Marathon UX Audit and UI Redesign preview"></div>
+              <h2>Marathon UX Audit & UI Redesign</h2>
+              <p>
+                UX audit and interface redesign for a confusing extraction-shooter menu flow.
+                Focused on navigation, loadout clarity, item comparison, and reducing friction
+                before match start.
+              </p>
+              <span class="case-link">
+                <span class="icon-arrow" aria-hidden="true"></span>
+                <span>View Case Study</span>
+              </span>
+            </a>
+
+            <a
+              class="project-card"
+              href="./elderscrolls.html"
+              aria-label="View The Elder Scrolls VI Interface Concept case study"
+            >
+              <div class="project-media project-media-elder" role="img" aria-label="The Elder Scrolls VI Interface Concept preview"></div>
+              <h2>The Elder Scrolls VI Interface Concept</h2>
+              <p>
+                Interface concept for a complex RPG system. Focused on inventory, quest logs,
+                map readability, pause menus, HUD hierarchy, and preserving world identity.
+              </p>
+              <span class="case-link">
+                <span class="icon-arrow" aria-hidden="true"></span>
+                <span>View Case Study</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="approach" id="approach">
+        <p class="statement">
+          Before design, I worked around <span>B2B SaaS</span>, client menus, support requests,
+          logistics, and web implementation. I'm comfortable with messy content, repeated client
+          changes, admin-style tools, forms, filters, tables, booking flows, and building digital
+          products that translate into accessible and functional experiences.
+        </p>
+
+        <div class="approach-details">
+          <div class="approach-copy">
+            <p>
+              I design digital experiences that work for the people using them and the teams
+              maintaining them. Start with what users actually need, map flows, test early, build
+              interfaces that don't need manuals.
+            </p>
+            <p>
+              My coding knowledge helps me think about spacing, responsiveness, states, and how the
+              interface behaves once it leaves Figma.
+            </p>
+          </div>
+          <div class="approach-spacer" aria-hidden="true"></div>
+
+          <div class="capability-list" aria-label="Capabilities">
+            <div class="capability-item">
+              <button type="button" aria-expanded="false" aria-controls="skill-strategy" data-skill-toggle>
+                <span>Strategy</span>
+                <span class="plus-mark" aria-hidden="true">+</span>
+              </button>
+              <p class="capability-copy" id="skill-strategy">
+                Clarifying what needs solving before the interface takes shape: goals, structure,
+                content priorities, and the real product problem behind the brief.
+              </p>
+            </div>
+            <div class="capability-item">
+              <button type="button" aria-expanded="false" aria-controls="skill-ux" data-skill-toggle>
+                <span>User Experience</span>
+                <span class="plus-mark" aria-hidden="true">+</span>
+              </button>
+              <p class="capability-copy" id="skill-ux">
+                Mapping flows, simplifying decisions, and shaping forms, filters, booking steps,
+                and dashboards so users can move through them without friction.
+              </p>
+            </div>
+            <div class="capability-item">
+              <button type="button" aria-expanded="false" aria-controls="skill-design" data-skill-toggle>
+                <span>Design</span>
+                <span class="plus-mark" aria-hidden="true">+</span>
+              </button>
+              <p class="capability-copy" id="skill-design">
+                Turning rough product ideas into polished screens, responsive layouts, components,
+                visual systems, and interface states that hold up in real use.
+              </p>
+            </div>
+            <div class="capability-item">
+              <button type="button" aria-expanded="false" aria-controls="skill-interaction" data-skill-toggle>
+                <span>Interaction</span>
+                <span class="plus-mark" aria-hidden="true">+</span>
+              </button>
+              <p class="capability-copy" id="skill-interaction">
+                Adding purposeful motion and micro-interactions that make state changes, feedback,
+                and navigation feel clear instead of decorative.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-top">
+        <p>Faddy Neddar</p>
+        <div class="footer-link-stack">
+          <nav class="social-links footer-socials" aria-label="Social links">
+            <a href="https://www.linkedin.com/in/fady-neddar-0b409b3a3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/neddarfaddy" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.youtube.com/@Shaheen602" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.artstation.com/shahin31" target="_blank" rel="noopener noreferrer">ArtStation</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer-middle">
+        <div>
+          <p>
+            <span>(Online)</span>
+            <span id="footer-time">Now, --:--:-- GMT+1</span>
+          </p>
+        </div>
+        <address>
+          <span>Based in Canastel,</span>
+          <span>Oran, Algeria</span>
+        </address>
+      </div>
+
+      <p class="footer-wordmark">Fady Neddar</p>
+    </footer>
+
+    <div class="contact-drawer-shell" id="contact-drawer" aria-hidden="true" inert>
+      <button class="contact-backdrop" type="button" data-contact-close aria-label="Close contact form"></button>
+      <aside class="contact-drawer" role="dialog" aria-modal="true" aria-labelledby="contact-title" tabindex="-1">
+        <button class="drawer-close" type="button" data-contact-close aria-label="Close contact form">x</button>
+
+        <div class="drawer-intro">
+          <p>Contact</p>
+          <h2 id="contact-title">Let's Work Together</h2>
+          <p>
+            Got a role, project, or just want to chat about design? Fill in the form and I'll get
+            back to you soon.
+          </p>
+        </div>
+
+        <nav class="social-links drawer-socials" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/fady-neddar-0b409b3a3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/neddarfaddy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.youtube.com/@Shaheen602" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.artstation.com/shahin31" target="_blank" rel="noopener noreferrer">ArtStation</a>
+        </nav>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label>
+              <span>First Name <em>*</em></span>
+              <input type="text" name="firstName" placeholder="First name" required />
+            </label>
+            <label>
+              <span>Last Name <em>*</em></span>
+              <input type="text" name="lastName" placeholder="Last name" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span>Email Address <em>*</em></span>
+              <input type="email" name="email" placeholder="email@company.com" required />
+            </label>
+            <label>
+              <span>Phone Number</span>
+              <input type="tel" name="phone" placeholder="07000-000000" />
+            </label>
+          </div>
+
+          <label>
+            <span>Enquiry Type <em>*</em></span>
+            <select name="enquiryType" required>
+              <option value="">Select one...</option>
+              <option>Product design</option>
+              <option>Interface redesign</option>
+              <option>UX audit</option>
+              <option>Front-end prototype</option>
+              <option>Other</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Message <em>*</em></span>
+            <textarea name="message" placeholder="Your message" required></textarea>
+          </label>
+<button class="button button-light send-button" type="submit">
+            <span class="icon-arrow" aria-hidden="true"></span>
+            <span>Send Message</span>
+          </button>
+        </form>
+      </aside>
+    </div>
+
+    <div class="theme-picker" data-theme-picker>
+      <div class="theme-menu" id="theme-menu" aria-hidden="true">
+        <button class="theme-option" type="button" data-theme-value="default">
+          <span class="theme-swatch swatch-default" aria-hidden="true"></span>
+          <span>Default</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="olive">
+          <span class="theme-swatch swatch-olive" aria-hidden="true"></span>
+          <span>Olive</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="cyan">
+          <span class="theme-swatch swatch-cyan" aria-hidden="true"></span>
+          <span>Cyan</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="wine">
+          <span class="theme-swatch swatch-wine" aria-hidden="true"></span>
+          <span>Wine</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="ember">
+          <span class="theme-swatch swatch-ember" aria-hidden="true"></span>
+          <span>Ember</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="plum">
+          <span class="theme-swatch swatch-plum" aria-hidden="true"></span>
+          <span>Plum</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="mono">
+          <span class="theme-swatch swatch-mono" aria-hidden="true"></span>
+          <span>Mono</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="paper">
+          <span class="theme-swatch swatch-paper" aria-hidden="true"></span>
+          <span>Paper</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="mint-light">
+          <span class="theme-swatch swatch-mint-light" aria-hidden="true"></span>
+          <span>Mint</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="sky-light">
+          <span class="theme-swatch swatch-sky-light" aria-hidden="true"></span>
+          <span>Sky</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="blush-light">
+          <span class="theme-swatch swatch-blush-light" aria-hidden="true"></span>
+          <span>Blush</span>
+        </button>
+        <button class="theme-option" type="button" data-theme-value="pink">
+          <span class="theme-swatch swatch-pink" aria-hidden="true"></span>
+          <span>Pink</span>
+        </button>
+      </div>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Choose color theme"
+        aria-expanded="false"
+        aria-controls="theme-menu"
+        data-theme-toggle
+      >
+        <span class="theme-toggle-mark" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="media-lightbox" data-media-lightbox aria-hidden="true">
+      <button class="media-lightbox-backdrop" type="button" data-media-close aria-label="Close image preview"></button>
+      <figure class="media-lightbox-frame">
+        <button class="media-lightbox-close" type="button" data-media-close aria-label="Close image preview">x</button>
+        <img src="" alt="" data-media-image />
+        <figcaption class="media-lightbox-caption" data-media-caption></figcaption>
+      </figure>
+    </div>
+
+    <script data-gsap src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

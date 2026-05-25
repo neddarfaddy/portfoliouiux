@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CareRoute Case Study | Fady Neddar - UI/UX Designer</title>
+    <meta
+      name="description"
+      content="CareRoute healthcare booking app case study by Fady Neddar, focused on symptom guidance, care routing, doctor comparison, and booking clarity."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="CareRoute Case Study - Fady Neddar" />
+    <meta
+      property="og:description"
+      content="Healthcare booking app design focused on symptom guidance, care routing, doctor comparison, and booking clarity."
+    />
+    <meta property="og:image" content="./imgs/social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CareRoute Case Study - Fady Neddar" />
+    <meta
+      name="twitter:description"
+      content="Healthcare booking app design focused on symptom guidance, care routing, doctor comparison, and booking clarity."
+    />
+    <meta name="twitter:image" content="./imgs/social-preview.png" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#121312" />
+    <script>
+      try {
+        const theme = localStorage.getItem("portfolio-theme") || "default";
+        const themeBackgrounds = {
+          default: "#121312",
+          olive: "#11140e",
+          cyan: "#101618",
+          wine: "#170f12",
+          ember: "#17110d",
+          plum: "#141018",
+          mono: "#111111",
+          paper: "#f3efe8",
+          "mint-light": "#e9f0e8",
+          "sky-light": "#e8eef0",
+          "blush-light": "#f0e9e9",
+          pink: "#f5e5ee"
+        };
+        const themeTransitionBackgrounds = {
+          default: "#0e0f0e",
+          olive: "#0c100b",
+          cyan: "#0b1010",
+          wine: "#100b0d",
+          ember: "#100d0a",
+          plum: "#0f0c11",
+          mono: "#050505",
+          paper: "#ded9cf",
+          "mint-light": "#d9e2d7",
+          "sky-light": "#d7e2e6",
+          "blush-light": "#e2d6d8",
+          pink: "#ead1df"
+        };
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.style.setProperty("--initial-bg", themeBackgrounds[theme] || "#121312");
+        document.documentElement.style.setProperty("--initial-transition-bg", themeTransitionBackgrounds[theme] || "#0e0f0e");
+      } catch {
+        document.documentElement.setAttribute("data-theme", "default");
+        document.documentElement.style.setProperty("--initial-bg", "#121312");
+        document.documentElement.style.setProperty("--initial-transition-bg", "#0e0f0e");
+      }
+    </script>
+    <style>
+      html,
+      body {
+        min-height: 100%;
+        margin: 0;
+        background: var(--initial-bg, #121312);
+        color: #f1f1f1;
+        color-scheme: dark;
+      }
+
+      body {
+        min-height: 100vh;
+      }
+
+      .page-transition {
+        position: fixed;
+        inset: 0;
+        z-index: 500;
+        pointer-events: none;
+        background: var(--initial-transition-bg, var(--initial-bg, #121312));
+      }
+
+    </style>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-transition" aria-hidden="true"></div>
+    <div class="background-waves" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <nav class="nav-shell">
+        <div class="nav-left">
+          <a class="brand" href="./index.html" aria-label="Fady Neddar home">Fady Neddar</a>
+          <span class="divider" aria-hidden="true">|</span>
+          <a href="./work.html">Work</a>
+          <span class="divider" aria-hidden="true">|</span>
+          <a href="./index.html#approach">Approach</a>
+          <span class="divider" aria-hidden="true">|</span>
+          <a href="./about.html">About</a>
+        </div>
+        <button
+          class="mobile-menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          data-mobile-menu-toggle
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <button class="button button-light nav-cta" type="button" data-contact-open>
+          <span class="icon-arrow" aria-hidden="true"></span>
+          <span>Let's Work Together</span>
+        </button>
+        <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+          <a href="./work.html">Work</a>
+          <a href="./index.html#approach">Approach</a>
+          <a href="./about.html">About</a>
+          <button class="button button-light" type="button" data-contact-open>
+            <span class="icon-arrow" aria-hidden="true"></span>
+            <span>Let's Work Together</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="case-page case-careroute">
+      <section class="case-shell case-hero" aria-labelledby="case-title">
+        <div class="case-hero-grid">
+          <div>
+            <h1 class="case-title" id="case-title">CareRoute Case Study</h1>
+            <p class="case-kicker">CareRoute Product Design</p>
+            <div class="case-meta-row" aria-label="Project details">
+              <span class="case-pill">Health App</span>
+              <span class="case-pill">Booking Flow</span>
+              <span class="case-pill">Mobile UI</span>
+            </div>
+          </div>
+          <div class="case-intro-copy">
+            <p>People do not know what type of doctor to see when something feels wrong.</p>
+            <p>I designed a health app that asks the right questions, routes them to the right care type, and gets them booked without pretending to diagnose them.</p>
+          </div>
+        </div>
+
+        <div class="case-snapshot" aria-label="CareRoute case study snapshot">
+          <article>
+            <span>Problem</span>
+            <p>People get diagnosis-heavy search results when what they need is a clear next step.</p>
+          </article>
+          <article>
+            <span>My Role</span>
+            <p>Product design, UX flow, mobile UI, and booking interaction design.</p>
+          </article>
+          <article>
+            <span>Timeline</span>
+            <p>Self-directed product concept.</p>
+          </article>
+          <article>
+            <span>Scope</span>
+            <p>Onboarding, symptom check, care recommendation, doctor comparison, and booking.</p>
+          </article>
+          <article>
+            <span>Tools</span>
+            <p>Figma, wireframes, prototypes, and UI systems.</p>
+          </article>
+          <article>
+            <span>Outcome</span>
+            <p>The design gives users a care type before doctor choice, reducing guesswork in the booking flow.</p>
+            <a href="#flow-title">Skip to flow</a>
+          </article>
+        </div>
+
+        <figure class="case-visual case-final" aria-label="CareRoute final mobile screens preview">
+          <div class="phone-strip">
+            <div class="phone-screen">
+              <h3>Tell us what is wrong</h3>
+              <p>Free text first, then focused questions.</p>
+              <div class="phone-block"></div>
+              <div class="phone-choice"></div>
+              <div class="phone-choice"></div>
+              <div class="phone-cta"></div>
+            </div>
+            <div class="phone-screen">
+              <h3>Recommended care</h3>
+              <p>Care type appears before doctor cards.</p>
+              <div class="phone-block"></div>
+              <div class="phone-block"></div>
+              <div class="phone-choice"></div>
+              <div class="phone-cta"></div>
+            </div>
+            <div class="phone-screen">
+              <h3>Choose a doctor</h3>
+              <p>Credentials, distance, and availability.</p>
+              <div class="phone-block"></div>
+              <div class="phone-block"></div>
+              <div class="phone-choice"></div>
+              <div class="phone-cta"></div>
+            </div>
+            <div class="phone-screen">
+              <h3>Appointment booked</h3>
+              <p>Time, location, and prep notes in one view.</p>
+              <div class="phone-block"></div>
+              <div class="phone-choice"></div>
+              <div class="phone-choice"></div>
+              <div class="phone-cta"></div>
+            </div>
+          </div>
+          <figcaption>
+            Final output preview - CareRoute moves from symptoms to care type, doctor choice, booking, and confirmation.
+          </figcaption>
+        </figure>
+
+      </section>
+
+      <section class="case-section" aria-labelledby="problem-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Problem</p>
+          <h2 class="case-section-title" id="problem-title">People need direction.</h2>
+          <p>
+            Symptom searches return diagnoses, not directions. Booking platforms show too many
+            options with no way to know which is right. The gap is not medical information - it is
+            someone telling you where to go.
+          </p>
+        </div>
+        <div class="pain-grid">
+          <article class="pain-card">
+            <span>Pain Point</span>
+            <h3>Wrong specialty, wasted time</h3>
+            <p>Many patients do not see the right specialist first, leading to delays in getting actual care.</p>
+          </article>
+          <article class="pain-card">
+            <span>Pain Point</span>
+            <h3>Symptom checkers cause anxiety</h3>
+            <p>Online symptom guidance produces inaccurate results that leave users more worried than when they started.</p>
+          </article>
+          <article class="pain-card">
+            <span>Pain Point</span>
+            <h3>Booking UX is broken</h3>
+            <p>Online medical forms are confusing and do not assess the patient's situation, pushing people away from digital booking.</p>
+          </article>
+          <article class="pain-card">
+            <span>Pain Point</span>
+            <h3>Nobody gives direction</h3>
+            <p>Platforms show doctors. Nobody tells you which type you need before showing them.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="quote-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Research</p>
+          <h2 class="case-section-title" id="quote-title">What Users Said</h2>
+          <p>One interview summed up the main problem: uncertainty delayed action.</p>
+        </div>
+        <div class="quote-grid two-up">
+          <blockquote class="quote-card">
+            <p>"She waited several days before doing anything. Then she searched online and it made her more anxious. She eventually visited a general doctor - not because she knew that was right, but because she had no idea which specialist to see."</p>
+            <cite>User Interview - Isabella, 29</cite>
+          </blockquote>
+          <figure class="case-visual case-mini-visual" aria-label="Research note visual">
+            <div class="care-flow">
+              <span>Symptom</span>
+              <span>Search</span>
+              <span>Anxiety</span>
+              <span>Delay</span>
+              <span>Guess</span>
+              <span>Doctor</span>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="persona-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Research</p>
+          <h2 class="case-section-title" id="persona-title">Personas</h2>
+          <p>Every persona hit the same wall: too many options, no clear next step.</p>
+        </div>
+        <div class="persona-grid">
+          <article class="persona-card">
+            <span>Isabella, 29 - Marketing Manager</span>
+            <h3>Needs simple guidance</h3>
+            <p>Does not know what specialist to see. Backs away from online booking when overwhelmed.</p>
+          </article>
+          <article class="persona-card">
+            <span>Adam, 35 - Freelance Designer</span>
+            <h3>Needs trust signals</h3>
+            <p>Takes online appointments but trusts them less. Needs credentials and proximity before committing.</p>
+          </article>
+          <article class="persona-card">
+            <span>Margaret, 52 - Nurse / Parent</span>
+            <h3>Needs a safer choice</h3>
+            <p>Researches conditions thoroughly. Wants trusted, personalised guidance and worries about choosing wrong.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="flow-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Process</p>
+          <h2 class="case-section-title" id="flow-title">Flow Overview</h2>
+          <p>The app asks for context, narrows the problem, recommends a care type, then supports booking.</p>
+        </div>
+        <figure class="case-visual case-mini-visual" aria-label="CareRoute flow diagram">
+          <div class="care-flow">
+            <span>Profile</span>
+            <span>Symptom Input</span>
+            <span>Questions</span>
+            <span>Care Type</span>
+            <span>Doctor Results</span>
+            <span>Confirmation</span>
+          </div>
+        </figure>
+      </section>
+
+      <section class="case-section" aria-labelledby="onboarding-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Final UI</p>
+          <h2 class="case-section-title" id="onboarding-title">Onboarding</h2>
+          <p>Health information is collected upfront - when the user is calm - so the symptom flow stays fast when it matters.</p>
+        </div>
+        <div class="design-pair">
+          <figure class="case-visual design-visual" aria-label="CareRoute onboarding screens">
+            <div class="phone-strip two-up">
+              <div class="phone-screen">
+                <h3>Basic profile</h3>
+                <p>Age, location, and care preferences.</p>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+              <div class="phone-screen">
+                <h3>Health context</h3>
+                <p>Known conditions, medication, and accessibility needs.</p>
+                <div class="phone-block"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+            </div>
+          </figure>
+          <div class="annotation-list">
+            <article class="annotation-card">
+              <span>Screen</span>
+              <h3>A short health setup</h3>
+              <p>The user adds basic context before starting a symptom flow.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Decision</span>
+              <h3>Low-pressure questions</h3>
+              <p>The layout keeps each step narrow so it does not feel like a medical form dump.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Fix</span>
+              <h3>Less typing during stress</h3>
+              <p>The app avoids asking for background details when the user is already worried about symptoms.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="symptom-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Final UI</p>
+          <h2 class="case-section-title" id="symptom-title">Symptom Check</h2>
+          <p>Free text first, structured questions second. The app opens with freedom, then narrows with multiple choice.</p>
+        </div>
+        <div class="design-pair">
+          <figure class="case-visual design-visual" aria-label="CareRoute symptom check screens">
+            <div class="phone-strip two-up">
+              <div class="phone-screen">
+                <h3>What feels wrong?</h3>
+                <p>Plain language input before categories.</p>
+                <div class="phone-block"></div>
+                <div class="phone-cta"></div>
+              </div>
+              <div class="phone-screen">
+                <h3>Follow-up questions</h3>
+                <p>Duration, severity, and location.</p>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+            </div>
+          </figure>
+          <div class="annotation-list">
+            <article class="annotation-card">
+              <span>Screen</span>
+              <h3>A two-part symptom flow</h3>
+              <p>The user describes the issue, then answers focused questions to help route the next step.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Decision</span>
+              <h3>Expression before structure</h3>
+              <p>People can say what is wrong in their own words before the interface starts narrowing the path.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Fix</span>
+              <h3>Less anxious guessing</h3>
+              <p>The user does not have to choose a specialty before the app understands the situation.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="booking-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Final UI</p>
+          <h2 class="case-section-title" id="booking-title">Booking</h2>
+          <p>The booking screen keeps doctor choice practical: nearby, available, credentialed, and tied to the recommended care type.</p>
+        </div>
+        <div class="design-pair">
+          <figure class="case-visual design-visual" aria-label="CareRoute booking screens">
+            <div class="phone-strip two-up">
+              <div class="phone-screen">
+                <h3>Available doctors</h3>
+                <p>Distance, rating, language, and next slot.</p>
+                <div class="phone-block"></div>
+                <div class="phone-block"></div>
+                <div class="phone-cta"></div>
+              </div>
+              <div class="phone-screen">
+                <h3>Pick a slot</h3>
+                <p>Times stay tied to the selected care type.</p>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+            </div>
+          </figure>
+          <div class="annotation-list">
+            <article class="annotation-card">
+              <span>Screen</span>
+              <h3>A filtered booking surface</h3>
+              <p>The doctor list appears after the care type is clear, with the strongest decision details visible.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Decision</span>
+              <h3>Commitment needs proof</h3>
+              <p>Credentials, distance, and availability are placed before the final booking action.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Fix</span>
+              <h3>Too many doctor cards</h3>
+              <p>The user sees a smaller, more useful set instead of browsing a directory while unsure.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="results-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Final UI</p>
+          <h2 class="case-section-title" id="results-title">Results</h2>
+          <p>Care type is shown before the doctor's name because some users just need a direction, not a booking.</p>
+        </div>
+        <div class="design-pair">
+          <figure class="case-visual design-visual" aria-label="CareRoute results screens">
+            <div class="phone-strip two-up">
+              <div class="phone-screen">
+                <h3>Recommended care</h3>
+                <p>Start with the type of care.</p>
+                <div class="phone-block"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+              <div class="phone-screen">
+                <h3>Why this route?</h3>
+                <p>Shows the answers that shaped the recommendation.</p>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+            </div>
+          </figure>
+          <div class="annotation-list">
+            <article class="annotation-card">
+              <span>Screen</span>
+              <h3>A care recommendation</h3>
+              <p>The app explains the care type and then offers doctor options if the user wants to book.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Decision</span>
+              <h3>Direction before names</h3>
+              <p>The result starts with "what kind of care" before introducing individual doctors.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Fix</span>
+              <h3>Doctor lists without context</h3>
+              <p>The user no longer has to infer the right specialty from search results.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="confirmation-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Final UI</p>
+          <h2 class="case-section-title" id="confirmation-title">Confirmation</h2>
+          <p>The final screen repeats the appointment, location, care type, and prep notes so the user knows exactly what happens next.</p>
+        </div>
+        <div class="design-pair">
+          <figure class="case-visual design-visual" aria-label="CareRoute confirmation screens">
+            <div class="phone-strip two-up">
+              <div class="phone-screen">
+                <h3>Booked</h3>
+                <p>Appointment time and doctor details.</p>
+                <div class="phone-block"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+              <div class="phone-screen">
+                <h3>Before you go</h3>
+                <p>Prep notes, documents, and route.</p>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-choice"></div>
+                <div class="phone-cta"></div>
+              </div>
+            </div>
+          </figure>
+          <div class="annotation-list">
+            <article class="annotation-card">
+              <span>Screen</span>
+              <h3>A next-step summary</h3>
+              <p>The confirmation collects the appointment, care type, address, and prep notes in one place.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Decision</span>
+              <h3>Reduce second guessing</h3>
+              <p>The strongest details are repeated after booking because users may still feel unsure.</p>
+            </article>
+            <article class="annotation-card">
+              <span>Fix</span>
+              <h3>Unclear after-booking state</h3>
+              <p>The user leaves with a clear appointment and a short list of things to bring or do.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="decision-title">
+        <div class="case-section-header">
+          <p class="case-kicker">Decisions</p>
+          <h2 class="case-section-title" id="decision-title">Key Decisions</h2>
+        </div>
+        <div class="decision-grid">
+          <article class="decision-item">
+            <span>Decision 01</span>
+            <p><strong>Open with free text</strong> &mdash; Users express themselves before being guided because jumping straight to multiple choice feels presumptuous when someone is anxious.</p>
+          </article>
+          <article class="decision-item">
+            <span>Decision 02</span>
+            <p><strong>The loader builds trust</strong> &mdash; An instant result feels arbitrary in a health context, so three visible steps make the recommendation feel considered.</p>
+          </article>
+          <article class="decision-item">
+            <span>Decision 03</span>
+            <p><strong>Care type before the doctor's name</strong> &mdash; Some users just need to know whether they need a GP or a specialist, so CareRoute serves both.</p>
+          </article>
+        </div>
+      </section>
+
+      <nav class="case-nav-row" aria-label="Case study navigation">
+        <a class="button button-dark" href="./work.html">
+          <span class="icon-arrow" aria-hidden="true"></span>
+          <span>Back to Work</span>
+        </a>
+        <a class="button button-light" href="./marathon.html">
+          <span class="icon-arrow" aria-hidden="true"></span>
+          <span>Next: Marathon</span>
+        </a>
+      </nav>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-top">
+        <p>Faddy Neddar</p>
+        <div class="footer-link-stack">
+          <nav class="social-links footer-socials" aria-label="Social links">
+            <a href="https://www.linkedin.com/in/fady-neddar-0b409b3a3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/neddarfaddy" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.youtube.com/@Shaheen602" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.artstation.com/shahin31" target="_blank" rel="noopener noreferrer">ArtStation</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer-middle">
+        <div>
+          <p>
+            <span>(Online)</span>
+            <span id="footer-time">Now, --:--:-- GMT+1</span>
+          </p>
+        </div>
+        <address>
+          <span>Based in Canastel,</span>
+          <span>Oran, Algeria</span>
+        </address>
+      </div>
+
+      <p class="footer-wordmark">Fady Neddar</p>
+    </footer>
+
+    <div class="contact-drawer-shell" id="contact-drawer" aria-hidden="true" inert>
+      <button class="contact-backdrop" type="button" data-contact-close aria-label="Close contact form"></button>
+      <aside class="contact-drawer" role="dialog" aria-modal="true" aria-labelledby="contact-title" tabindex="-1">
+        <button class="drawer-close" type="button" data-contact-close aria-label="Close contact form">x</button>
+
+        <div class="drawer-intro">
+          <p>Contact</p>
+          <h2 id="contact-title">Let's Work Together</h2>
+          <p>
+            Got a role, project, or just want to chat about design? Fill in the form and I'll get
+            back to you soon.
+          </p>
+        </div>
+
+        <nav class="social-links drawer-socials" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/fady-neddar-0b409b3a3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/neddarfaddy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.youtube.com/@Shaheen602" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.artstation.com/shahin31" target="_blank" rel="noopener noreferrer">ArtStation</a>
+        </nav>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label>
+              <span>First Name <em>*</em></span>
+              <input type="text" name="firstName" placeholder="First name" required />
+            </label>
+            <label>
+              <span>Last Name <em>*</em></span>
+              <input type="text" name="lastName" placeholder="Last name" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span>Email Address <em>*</em></span>
+              <input type="email" name="email" placeholder="email@company.com" required />
+            </label>
+            <label>
+              <span>Phone Number</span>
+              <input type="tel" name="phone" placeholder="07000-000000" />
+            </label>
+          </div>
+
+          <label>
+            <span>Enquiry Type <em>*</em></span>
+            <select name="enquiryType" required>
+              <option value="">Select one...</option>
+              <option>Product design</option>
+              <option>Interface redesign</option>
+              <option>UX audit</option>
+              <option>Front-end prototype</option>
+              <option>Other</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Message <em>*</em></span>
+            <textarea name="message" placeholder="Your message" required></textarea>
+          </label>
+<button class="button button-light send-button" type="submit">
+            <span class="icon-arrow" aria-hidden="true"></span>
+            <span>Send Message</span>
+          </button>
+        </form>
+      </aside>
+    </div>
+
+    <div class="theme-picker" data-theme-picker>
+      <div class="theme-menu" id="theme-menu" aria-hidden="true">
+        <button class="theme-option" type="button" data-theme-value="default"><span class="theme-swatch swatch-default" aria-hidden="true"></span><span>Default</span></button>
+        <button class="theme-option" type="button" data-theme-value="olive"><span class="theme-swatch swatch-olive" aria-hidden="true"></span><span>Olive</span></button>
+        <button class="theme-option" type="button" data-theme-value="cyan"><span class="theme-swatch swatch-cyan" aria-hidden="true"></span><span>Cyan</span></button>
+        <button class="theme-option" type="button" data-theme-value="wine"><span class="theme-swatch swatch-wine" aria-hidden="true"></span><span>Wine</span></button>
+        <button class="theme-option" type="button" data-theme-value="ember"><span class="theme-swatch swatch-ember" aria-hidden="true"></span><span>Ember</span></button>
+        <button class="theme-option" type="button" data-theme-value="plum"><span class="theme-swatch swatch-plum" aria-hidden="true"></span><span>Plum</span></button>
+        <button class="theme-option" type="button" data-theme-value="mono"><span class="theme-swatch swatch-mono" aria-hidden="true"></span><span>Mono</span></button>
+        <button class="theme-option" type="button" data-theme-value="paper"><span class="theme-swatch swatch-paper" aria-hidden="true"></span><span>Paper</span></button>
+        <button class="theme-option" type="button" data-theme-value="mint-light"><span class="theme-swatch swatch-mint-light" aria-hidden="true"></span><span>Mint</span></button>
+        <button class="theme-option" type="button" data-theme-value="sky-light"><span class="theme-swatch swatch-sky-light" aria-hidden="true"></span><span>Sky</span></button>
+        <button class="theme-option" type="button" data-theme-value="blush-light"><span class="theme-swatch swatch-blush-light" aria-hidden="true"></span><span>Blush</span></button>
+        <button class="theme-option" type="button" data-theme-value="pink"><span class="theme-swatch swatch-pink" aria-hidden="true"></span><span>Pink</span></button>
+      </div>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Choose color theme"
+        aria-expanded="false"
+        aria-controls="theme-menu"
+        data-theme-toggle
+      >
+        <span class="theme-toggle-mark" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="media-lightbox" data-media-lightbox aria-hidden="true">
+      <button class="media-lightbox-backdrop" type="button" data-media-close aria-label="Close image preview"></button>
+      <figure class="media-lightbox-frame">
+        <button class="media-lightbox-close" type="button" data-media-close aria-label="Close image preview">x</button>
+        <img src="" alt="" data-media-image />
+        <figcaption class="media-lightbox-caption" data-media-caption></figcaption>
+      </figure>
+    </div>
+
+    <script data-gsap src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
+
+
